@@ -1,0 +1,13 @@
+# robots.txt for app.mokio.online
+# https://app.mokio.online
+
+User-agent: *
+Allow: /
+
+# Assets / non-content
+Disallow: /script/
+Disallow: /*.css$
+Disallow: /*.js$
+
+# Sitemap
+Sitemap: https://app.mokio.online/sitemap.xml

@@ -82,12 +82,12 @@
           <img src="${ROOT}images/logo.svg" alt="Mokio" class="logo-img">
           <span class="logo-text">Mokio</span>
         </a>
-        <p>Play. Connect. Create.</p>
+        <p>Games. Messaging. Connect.</p>
       </div>
       <div class="footer-links">
         <a href="${MAIN}">Home</a>
         <a href="${MAIN}#features">Features</a>
-        <a href="${MAIN}pages/music.html">Music</a>
+        <a href="https://app.mokio.online/apps/crossfire.html">Games</a>
         <a href="${MAIN}pages/messaging.html">Messaging</a>
         <a href="${MAIN}#waitlist">Waitlist</a>
         <a href="${DONATE}" target="_blank" rel="noopener">Donate</a>
